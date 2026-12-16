@@ -1,28 +1,28 @@
 {
  "date": "2026-12-15",
  "sources": {
-  "greenhouse": 4052,
-  "ashby": 1456,
+  "greenhouse": 4092,
+  "ashby": 1447,
   "smartrecruiters": 69,
-  "lever": 1015,
-  "bamboohr": 21,
+  "lever": 1012,
+  "bamboohr": 24,
   "himalayas": 240,
-  "remotive": 84,
+  "remotive": 77,
   "remoteok": 100,
-  "weworkremotely": 748
+  "weworkremotely": 797
  },
  "rejected": {
-  "title": 6694,
-  "not remote": 459,
-  "too old": 216,
-  "duplicate/seen": 110,
-  "not US": 116,
-  "salary below floor": 4,
-  "title excluded": 144,
+  "title": 6704,
+  "not remote": 468,
+  "too old": 225,
+  "duplicate/seen": 111,
+  "not US": 120,
+  "salary below floor": 5,
+  "title excluded": 180,
   "hybrid/onsite": 16,
   "not full-time": 1
  },
  "boards_found": 138,
- "discovered": 7785,
- "candidates": 25
+ "discovered": 7858,
+ "candidates": 28
 }
