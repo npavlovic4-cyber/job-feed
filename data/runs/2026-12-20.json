@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-20",
+ "sources": {
+  "greenhouse": 4102,
+  "ashby": 1439,
+  "smartrecruiters": 65,
+  "lever": 1012,
+  "bamboohr": 21,
+  "himalayas": 240,
+  "remotive": 98,
+  "remoteok": 99,
+  "weworkremotely": 731
+ },
+ "rejected": {
+  "title": 6643,
+  "not remote": 477,
+  "duplicate/seen": 111,
+  "too old": 214,
+  "not US": 123,
+  "salary below floor": 9,
+  "title excluded": 163,
+  "hybrid/onsite": 17,
+  "not full-time": 1
+ },
+ "boards_found": 138,
+ "discovered": 7807,
+ "candidates": 49
+}
