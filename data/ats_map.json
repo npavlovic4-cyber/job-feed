@@ -243,7 +243,8 @@
  ],
  "pandadoc": [
   "greenhouse",
-  "ashby"
+  "ashby",
+  "bamboohr"
  ],
  "placemakr": [
   "lever"
@@ -307,7 +308,8 @@
   "greenhouse"
  ],
  "smartsheet": [
-  "greenhouse"
+  "greenhouse",
+  "bamboohr"
  ],
  "sonder": [
   "ashby"
